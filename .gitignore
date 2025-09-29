@@ -1,0 +1,4 @@
+data/
+derived/
+*.R
+!seeds.R
